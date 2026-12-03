@@ -70,6 +70,14 @@ replace or duplicate it:
   kind of lightweight, backend-free engagement signal as the Library
   resume feature above, and a natural companion to whatever streak/badge
   system BMA's own dashboard already runs.
+- **Per-child attendance tracking.** Raised directly by a real enrolled
+  family: there's no way today to see which classes a student actually
+  attended versus missed — a parent has to remember on their own, the
+  same category of gap as the Library resume feature above, confirmed
+  independently. Demonstrated here on the Family page: pick a class and
+  date, mark attended or missed, see a running tally and short history
+  per child — client-side, no backend, same pattern as everything else
+  in this section.
 - **Push notifications, beyond just class reminders** — new
   Kids-Teach-Kids content from followed channels, streak/progress
   nudges tied to the existing gamification LaSoft built, and parent-side

@@ -3,6 +3,7 @@ import { PageHeader } from "../components/PageHeader";
 import { Surface } from "../components/Surface";
 import { Badge } from "../components/Badge";
 import { Button } from "../components/Button";
+import { AttendanceTracker } from "../components/AttendanceTracker";
 import { useParentAccess } from "../context/ParentAccessContext";
 import styles from "./Family.module.css";
 
@@ -53,6 +54,7 @@ export function Family() {
               <Badge tone="gold">{child.streakDays}-day streak</Badge>
             </div>
             <p className={styles.next}>Next: {child.nextSession}</p>
+            <AttendanceTracker childName={child.name} />
             <Button variant="secondary" onClick={handOff}>
               Done — lock parent tools
             </Button>

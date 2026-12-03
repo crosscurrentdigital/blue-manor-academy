@@ -274,3 +274,11 @@ explicitly rather than silently replacing what was there before.
   real, device-tracked daily visit streak (not a sample number) on the
   Today screen — the same kind of lightweight engagement signal, built
   the same way, with no backend required.
+- **There's no way today to see which classes a student actually
+  attended versus missed** — raised directly by a real enrolled family
+  (not secondhand), independent of Britton's own confirmation about the
+  Library gap above. A parent has to remember on their own, the same
+  category of gap. Now demonstrated as a real, working feature in this
+  demo's Family page: per-child, per-class attendance marking (attended/
+  missed, any date), a running tally, and a short history — client-side,
+  same no-backend pattern as everything else in this section.
